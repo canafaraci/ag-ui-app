@@ -1,0 +1,15 @@
+fastapi>=0.104.1
+uvicorn>=0.24.0
+pydantic>=2.5.0
+python-multipart>=0.0.6
+requests~=2.27.1
+ffmpeg-progress-yield>=0.7.0
+pycryptodome>=3.19.0
+pycryptodomex>=3.19.0
+python-dotenv>=1.0.0
+nv-ingest-client
+pytest>=7.4.0
+PyPDF2>=3.0.0
+google-genai
+agno
+openai>=1.0.0
